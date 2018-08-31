@@ -1,3 +1,1 @@
-1
-2
-3
+[Go back to home](https://github.com/javaice/knowledge-base/wiki/)
